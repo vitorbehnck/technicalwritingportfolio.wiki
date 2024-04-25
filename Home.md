@@ -2,9 +2,10 @@
 
 Navigate in this repository
 
-* Technical Writing Projects
-* How to become a Technical Writer
-* About the author
+
+*  Portfolio | My TW projects.
+* Becoming a Technical Writer | Learn more about TW here
+* About the author | Check out my CV here.
 
 
 ***
