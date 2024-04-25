@@ -2,8 +2,7 @@
 
 > <img src="https://github.com/vitorbehnck/technicalwritingportfolio/blob/main/thumbnail_IMG_5788.jpg" alt="descrição da imagem" width="302" height="403">
 
-Navigate in this repository
-
+### Navigate in this repository
 
 *  Portfolio | My TW projects.
 * Becoming a Technical Writer | Learn more about TW here
