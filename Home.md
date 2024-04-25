@@ -1,5 +1,7 @@
 # Welcome to Vítor Behnck's Technical Writing portfolio.
 
+> <img src="https://github.com/vitorbehnck/technicalwritingportfolio/blob/main/thumbnail_IMG_5788.jpg" alt="descrição da imagem" width="302" height="403">
+
 Navigate in this repository
 
 
