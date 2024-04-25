@@ -16,4 +16,4 @@ Navigate in this repository
 ### Vítor Pluceno Behnck
 works as a Technical Writer since 2024. He is as Master's student in English: Linguistic Studies at Universidade Federal de Santa Catarina (Florianópolis, Brazil) and holds a Bachelor's degree in English Teaching by the same institution. Vítor is interested in software documentation, generative Artificial Intelligence tools, and linguistic studies.
 
-You can get in touch via [vitorbehnck@gmail.com](vitorbehnck@gmail.com) or [@BehnckVP](https://x.com/BehnckVP).
+You can get in touch via [vitorbehnck@gmail.com](mailto:vitorbehnck@gmail.com) or [@BehnckVP](https://x.com/BehnckVP).
